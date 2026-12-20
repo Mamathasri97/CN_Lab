@@ -1,0 +1,142 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\chowd>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2405:201:c40b:2011:4e7f:b5a3:2c08:d47a
+   Temporary IPv6 Address. . . . . . : 2405:201:c40b:2011:19a4:9f21:44c0:8382
+   Link-local IPv6 Address . . . . . : fe80::722c:86f8:1f8a:ba50%15
+   IPv4 Address. . . . . . . . . . . : 192.168.29.139
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::ae10:7ff:feba:2dbf%15
+                                       192.168.29.1
+
+C:\Users\chowd>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : MAMATHA
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : BE-82-F2-56-65-2E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #4
+   Physical Address. . . . . . . . . : BA-82-F2-56-65-2E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : B8-82-F2-56-65-2E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2405:201:c40b:2011:4e7f:b5a3:2c08:d47a(Preferred)
+   Temporary IPv6 Address. . . . . . : 2405:201:c40b:2011:19a4:9f21:44c0:8382(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::722c:86f8:1f8a:ba50%15(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.29.139(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 14:57:54
+   Lease Expires . . . . . . . . . . : 21 December 2026 03:57:53
+   Default Gateway . . . . . . . . . : fe80::ae10:7ff:feba:2dbf%15
+                                       192.168.29.1
+   DHCP Server . . . . . . . . . . . : 192.168.29.1
+   DHCPv6 IAID . . . . . . . . . . . : 163087090
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-DC-DF-1D-00-E0-4C-68-00-F3
+   DNS Servers . . . . . . . . . . . : 2405:201:c40b:2011::c0a8:1d01
+                                       192.168.29.1
+                                       2405:201:c40b:2011::c0a8:1d01
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\chowd>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\chowd>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\chowd>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=19ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=111
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 19ms, Average = 17ms
+
+C:\Users\chowd>nslookup google.com
+Server:  reliance.reliance
+Address:  2405:201:c40b:2011::c0a8:1d01
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:82f::200e
+          192.178.158.113
+          192.178.158.100
+          192.178.158.138
+          192.178.158.139
+          192.178.158.102
+          192.178.158.101
+
+
+C:\Users\chowd>tracet google.com
+'tracet' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\chowd>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+B8-82-F2-56-65-2E   \Device\Tcpip_{B35E274B-0EC0-4832-81C3-EC4CADBDC360}
